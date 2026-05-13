@@ -1,0 +1,159 @@
+<!-- Examen Carlos Plaza-->
+<!DOCTYPE html>
+<html lang="es">
+    <head> <!-- Este es el codigo del Examen-->
+        <meta charset="utf-8"> <!-- Encode -->
+        <title>Exámen Informática Industrial</title>
+        <link rel="stylesheet" href="Examen_HTML.css">
+            <style>
+                .formulario {
+                    width: 350px;
+                    padding: 20px;
+                    margin: 20px auto;
+                    background: #f7f7f7;
+                    border-radius: 12px;
+                    font-family: Arial, sans-serif;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+
+                .formulario label {
+                    font-weight: bold;
+                }
+
+                .formulario input,
+                .formulario select,
+                .formulario textarea {
+                    width: 100%;
+                    padding: 8px;
+                    margin-top: 5px;
+                    margin-bottom: 15px;
+                    border: 1px solid #ccc;
+                    border-radius: 8px;
+                    box-sizing: border-box;
+                }
+
+                .formulario button {
+                    width: 100%;
+                    padding: 10px;
+                    background: #4CAF50;
+                    color: white;
+                    border: none;
+                    border-radius: 8px;
+                    font-size: 16px;
+                    cursor: pointer;
+                }
+
+                .formulario button:hover {
+                    background: #45a049;
+                }
+             </style>
+
+    </head>
+    <body>
+        <h1>Carlos Plaza Castro</h1>
+        <h2>Horario Lectivo 1ºGrado Superior Técnico Superior en Automatización y Robótica Industrial Curso 2025/206 IES Luis de Lucena</h2>
+        <img src="Imágenes/logo.png" alt="instituto" height="50" >
+
+        <!-- TABLA 1 -->
+        <table class="horario">    
+            <tr>  
+                <!-- Se ponen la primeras fila y se usa th-->
+                <th>Horas</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miercoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+
+            <tr> 
+                <td>8:30-9:25</td>
+                <td class="DASP"> DASP </td>
+                <td  class="SSP" rowspan="2">SSP</td>
+                <td class="SENH" rowspan="2">SENH</td>
+                <td class="SP" rowspan="2">SP</td>
+                <td class="SSP" rowspan="2">SSP</td>
+            </tr>
+
+            <tr> 
+                <td>9:25-10:20</td>
+                <td class="SP">SP</td>
+            </tr>
+
+            <tr> 
+                <td>10:20-11:15</td>
+                <td class="IPCGS">IPCGS</td>
+                <td class="SP">SP</td>
+                <td class="SMR">SMR</td>
+                <td class="DASP">DASP</td>
+                <td class="IPCGS">IPCGS</td>
+            </tr>
+            <tr> 
+                <td>11:15-11:45</td>
+                <td  class="Recreo" colspan="5">Recreo</td>
+            </tr>
+            <tr> 
+                <td>11:45-12:40</td>
+                <td class="IPE-I">IPE-I</td>
+                <td class="SP">SP</td>
+                <td class="IPE-I">IPE-I</td>
+                <td class="SMR" rowspan="2">SMR</td>
+                <td class="SENH" rowspan="2">SENH</td>
+            </tr>
+            <tr> 
+                <td>12:40-13:35</td>
+                <td class="PIMAR">PIMAR</td>
+                <td class="DT" rowspan="2">DT</td>
+                <td class="IFI" rowspan="2">IFI</td>
+            </tr>
+            <tr> 
+                <td>13:35-14:30</td>
+                <td class="DT">DT</td>
+                <td class="IPE-I">IPE-I</td>
+                <td class="SASP">SASP</td>
+            </tr>
+        </table>
+        <section id="Contacto"> 
+            <h2>Dudas y consultas</h2>
+            <form class="formulario">
+                <div class="itemform">
+                    <label for="Nombre:">Nombre:</label>
+                    <input type="text" id="Nombre:" minlength="2" maxlength="64" required>
+                </div>
+                <div class="itemform">
+                    <label for="primer:">Primer apellido:</label>
+                    <input type="text" id="primer" minlength="2" maxlength="64" required>
+                </div>
+                <div class="itemform">
+                    <label for="segun:">Segundo apellido:</label>
+                    <input type="text" id="segun:" minlength="2" maxlength="64" required>
+                </div>
+                <div class="itemform">
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" min="0" required>
+                </div>
+                <div class="itemform">
+                    <label for="fecha">Fecha nacimiento</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                 <label for="estudios">Estudios cursados previamente:</label><br>
+                 <select id="estudios" name="estudios" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="ESO">ESO</option>
+                    <option value="Bachillerato">Bachillerato</option>
+                    <option value="FP">Formación Profesional</option>
+                    <option value="Universidad">Universidad</option>
+                    <option value="Otros">Otros</option>
+                 </select><br><br>
+                <div class="itemform">
+                    <label id="ingreso" for="Mensaje">Motivación para ingresar en el grado:</label>
+                    <textarea id="ingreso" rows="4" required></textarea>
+                </div>
+                <div class="itemform">
+                    <input type="submit" id="Boton" name="Enviar" value="Enviar">
+                </div>
+            </form>
+
+        </section>
+    </body>
+</html>

@@ -1,0 +1,88 @@
+/* Examen  Carlos Plaza*/
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 30px;
+}
+
+/* Centrar títulos */
+h1, h2 , h3, h4{
+    text-align: center;
+}
+
+/* Centrar tablas */
+table {
+    margin: 30px auto; /* auto = centrado */
+    border-collapse: collapse;
+}
+
+/* Caption alineado a la izquierda */
+caption {
+    margin-bottom: 10px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Tabla */
+.horario {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Celdas */
+.horario th{
+    border: 1px solid #dcdcdc;
+    padding: 10px;
+    text-align: center;
+    background: #ddacac;
+}
+.horario td{
+    border: 1px solid #dcdcdc;
+    padding: 10px;
+    text-align: center;
+    background: #dcdcdc;
+}
+/*COLORES POR DÍA (columna 2 a 6) */
+.horario th:nth-child(2) { background-color: #e3f2fd; } /* Lunes */
+.horario th:nth-child(3) { background-color: #e8f5e9; } /* Martes */
+.horario th:nth-child(4) { background-color: #fff3e0; } /* Miércoles */
+.horario th:nth-child(5) { background-color: #f3e5f5; } /* Jueves */
+.horario th:nth-child(6) { background-color: #e0f7fa; } /* Viernes */
+
+/* Bordes redondeados */
+.horario tr:first-child th:first-child {
+    border-top-left-radius: 12px;
+}
+.horario tr:first-child th:last-child {
+    border-top-right-radius: 12px;
+}
+.horario tr:last-child td:first-child {
+    border-bottom-left-radius: 12px;
+}
+.horario tr:last-child td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+/* Recreo */
+.Recreo {
+    background: #e39f5b !important;
+    
+}
+
+/* Colores asignatura */
+.DASP { background: #b3e5fc !important; }
+.SP { background: #ffe082 !important; }
+.SSP { background: #ffccbc !important; }
+.SENH { background: #d1c4e9 !important; }
+.IPCGS { background: #c8e6c9 !important; }
+.IPE-I { background: #f8bbd0 !important; }
+.PIMAR { background: #fff9c4 !important; }
+.DT { background: #bbdefb !important; }
+.IFI { background: #dcedc8 !important; }
+.SMR { background: #ffecb3 !important; }
+.SASP { background: #f0f4c3 !important; }
